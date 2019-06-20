@@ -1,4 +1,4 @@
-**## # this is my first blog on wiki**
+[[https://github.com/murthylspace/cloneofbootstrap/wiki/second-blog][second one]]**## # this is my first blog on wiki**
 ***__
 #+BEGIN_QUOTE
 
