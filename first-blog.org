@@ -3,3 +3,6 @@
 #+BEGIN_QUOTE
 
 #+END_QUOTE
+
+
+[[https://github.com/murthylspace/cloneofbootstrap/wiki/second-blog][second one]]
